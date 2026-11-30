@@ -231,6 +231,10 @@ indexes, which allows SQL Server to access only the students of the current room
 - SQL schema, indexes, and analytical queries are stored as separate files under
   `sql/`.
 
+## Docker 
+docker build -t ivanlukhtsin/rooms-students:v1 .
+docker run -it --rm --env-file .env -e DB_SERVER=host.docker.internal -v "${PWD}/output:/app/output" ivanlukhtsin/rooms-students:v1
+
 ## Author
 
 ivanlukhtsin-prog
