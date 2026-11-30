@@ -5006,27 +5006,27 @@
         <room>
             <id>661</id>
             <name>Room #661</name>
-            <avg_age>13.71</avg_age>
+            <avg_age>13.72</avg_age>
         </room>
         <room>
             <id>913</id>
             <name>Room #913</name>
-            <avg_age>21.66</avg_age>
+            <avg_age>21.68</avg_age>
         </room>
         <room>
             <id>111</id>
             <name>Room #111</name>
-            <avg_age>33.62</avg_age>
+            <avg_age>33.64</avg_age>
         </room>
         <room>
             <id>957</id>
             <name>Room #957</name>
-            <avg_age>35.02</avg_age>
+            <avg_age>35.04</avg_age>
         </room>
         <room>
             <id>773</id>
             <name>Room #773</name>
-            <avg_age>37.07</avg_age>
+            <avg_age>37.08</avg_age>
         </room>
     </top_smallest_avg_age_rooms>
     <top_largest_age_diff_rooms>
